@@ -1,0 +1,5 @@
+build/
+notarized/
+*.app
+xcuserdata/
+.DS_Store
