@@ -2,6 +2,9 @@
 
 Hold anything against your MacBook's screen and get its color. It lives in the menu bar, and the camera stays off.
 
+**[Download NoCam Color](https://github.com/thejoaosv/nocamcolor/releases/latest/download/NoCamColor.dmg)** for macOS 13
+or later. Open the DMG and drag NoCam Color into Applications. It's signed and notarized by Apple.
+
 Click the eyedropper in the menu bar. The screen turns into a lamp. Press something flat on the glass just under
 the camera, and the color fills the screen and is copied to your clipboard.
 
